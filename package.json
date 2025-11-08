@@ -1,5 +1,5 @@
 {
-  "name": "",
+  "name": "claude-code-todo-app",
   "private": true,
   "type": "module",
   "scripts": {

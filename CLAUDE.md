@@ -262,3 +262,4 @@ DATABASE_URL=./.wrangler/state/v3/d1/miniflare-D1DatabaseObject/...
 - Screen reader compatibility
 - Proper heading hierarchy
 - Sufficient color contrast ratios (4.5:1 for normal text)
+- Run typecheck and lint after completing tasks and be sure they ALWAYS pass.
